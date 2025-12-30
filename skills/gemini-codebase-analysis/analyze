@@ -1,0 +1,7 @@
+#!/usr/bin/env bash
+# Gemini Codebase Analyzer - Convenience wrapper
+# Usage: ./analyze /path/to/repo "your question"
+# Usage: ./analyze /path/to/repo --template architecture
+
+SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
+python3 "$SCRIPT_DIR/gemini_codebase_analyzer.py" "$@"
